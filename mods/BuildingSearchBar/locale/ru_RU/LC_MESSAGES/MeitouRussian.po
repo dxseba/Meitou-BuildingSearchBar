@@ -1,0 +1,10 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Search bar"
+msgstr "Поисковая строка"
+
+msgid "Search"
+msgstr "Поиск"

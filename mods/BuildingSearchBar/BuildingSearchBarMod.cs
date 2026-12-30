@@ -11,6 +11,7 @@ public sealed class BuildingSearchBarMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         // "SEARCH" and "Search" in the game's language, from the installed original's search_bar catalogues.
         if (OriginalFolder.Find(context) is { } original) context.AddTranslations("search_bar", original);
 
